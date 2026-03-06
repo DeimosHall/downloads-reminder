@@ -1,0 +1,6 @@
+[Unit]
+Description=Check Downloads Folder for Cleanup
+
+[Service]
+Type=oneshot
+ExecStart=%h/.cargo/bin/downloads-reminder

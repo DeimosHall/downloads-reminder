@@ -1,0 +1,9 @@
+[Unit]
+Description=Run Downloads Reminder 1 minute after login
+
+[Timer]
+OnStartupSec=1min
+Unit=downloads-reminder.service
+
+[Install]
+WantedBy=timers.target
