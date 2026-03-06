@@ -7,12 +7,9 @@ fn main() -> CmdResult {
     let dir = "/home/deimos/Downloads";
 
     match is_dir_empty(dir) {
-        Ok(false) => {
-            let msg = "Clean the Downloads folder!";
-            run_cmd!(notify-send $msg)?;
-        }
+        Ok(false) => run_cmd!(notify-send "Clean the Downloads folder!")?,
         Ok(true) => {}
-        Err(err) => eprintln!("Error: ${err}"),
+        Err(err) => eprintln!("Error: {err}"),
     }
 
     Ok(())
